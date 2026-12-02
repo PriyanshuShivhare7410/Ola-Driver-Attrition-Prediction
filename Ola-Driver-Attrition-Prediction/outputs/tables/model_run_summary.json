@@ -1,0 +1,67 @@
+{
+  "random_state": 42,
+  "test_size": 0.25,
+  "cv_folds": 5,
+  "smote_applied_inside_training_pipeline_only": true,
+  "numeric_features": [
+    "Age_Last",
+    "Age_Mean",
+    "Education_Level",
+    "Joining_Designation",
+    "Grade_Last",
+    "Grade_Change",
+    "Income_First",
+    "Income_Last",
+    "Income_Mean",
+    "Income_Std",
+    "Income_Increased",
+    "Quarterly_Rating_First",
+    "Quarterly_Rating_Last",
+    "Quarterly_Rating_Mean",
+    "Quarterly_Rating_Std",
+    "Quarterly_Rating_Increased",
+    "Total_Business_Value_Last",
+    "Total_Business_Value_Mean",
+    "Total_Business_Value_Sum",
+    "Total_Business_Value_Std",
+    "Months_Observed",
+    "Tenure_Months"
+  ],
+  "categorical_features": [
+    "City",
+    "Gender"
+  ],
+  "selected_model_by_cv_roc_auc": "Gradient Boosting",
+  "best_test_roc_auc": 0.9466291771701895,
+  "models": [
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9093959731543624,
+      "Precision": 0.9249394673123487,
+      "Recall": 0.9432098765432099,
+      "F1": 0.9339853300733496,
+      "ROC_AUC": 0.9466291771701895,
+      "Best_CV_ROC_AUC": 0.94608776851047
+    },
+    {
+      "Model": "Bagging (Decision Tree)",
+      "Accuracy": 0.8791946308724832,
+      "Precision": 0.9280205655526992,
+      "Recall": 0.891358024691358,
+      "F1": 0.9093198992443325,
+      "ROC_AUC": 0.9407601318596083,
+      "Best_CV_ROC_AUC": 0.9407058490920759
+    }
+  ],
+  "classification_report_model": "Gradient Boosting",
+  "confusion_matrix": [
+    [
+      160,
+      31
+    ],
+    [
+      23,
+      382
+    ]
+  ]
+}

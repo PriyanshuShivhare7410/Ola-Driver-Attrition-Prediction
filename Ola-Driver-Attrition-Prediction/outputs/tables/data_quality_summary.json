@@ -1,0 +1,15 @@
+{
+  "raw_rows": 19104,
+  "raw_columns": 13,
+  "unique_drivers": 2381,
+  "duplicate_raw_rows": 0,
+  "missing_age_raw": 61,
+  "missing_gender_raw": 52,
+  "missing_last_working_date_raw": 17488,
+  "driver_level_rows": 2381,
+  "driver_level_unique_ids": 2381,
+  "drivers_left": 1616,
+  "drivers_retained": 765,
+  "attrition_rate_pct": 67.87064258714825,
+  "retention_rate_pct": 32.129357412851746
+}

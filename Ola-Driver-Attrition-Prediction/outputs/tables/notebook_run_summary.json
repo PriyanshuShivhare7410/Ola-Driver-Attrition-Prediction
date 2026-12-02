@@ -1,0 +1,29 @@
+{
+  "source_rows": 19104,
+  "source_unique_drivers": 2381,
+  "driver_level_rows": 2381,
+  "drivers_left": 1616,
+  "drivers_retained": 765,
+  "attrition_rate_pct": 67.87064258714825,
+  "selected_model_by_cv_roc_auc": "Gradient Boosting",
+  "models": [
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9093959731543624,
+      "Precision": 0.9249394673123487,
+      "Recall": 0.9432098765432099,
+      "F1": 0.9339853300733496,
+      "ROC_AUC": 0.9466291771701895,
+      "Best_CV_ROC_AUC": 0.94608776851047
+    },
+    {
+      "Model": "Bagging (Decision Tree)",
+      "Accuracy": 0.8791946308724832,
+      "Precision": 0.9280205655526992,
+      "Recall": 0.891358024691358,
+      "F1": 0.9093198992443325,
+      "ROC_AUC": 0.9407601318596083,
+      "Best_CV_ROC_AUC": 0.9407058490920759
+    }
+  ]
+}

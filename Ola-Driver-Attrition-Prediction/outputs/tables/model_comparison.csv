@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1,ROC_AUC,Best_CV_ROC_AUC,Best_Parameters
+Gradient Boosting,0.9093959731543624,0.9249394673123487,0.9432098765432099,0.9339853300733496,0.9466291771701895,0.94608776851047,"{'model__learning_rate': 0.05, 'model__n_estimators': 120}"
+Bagging (Decision Tree),0.8791946308724832,0.9280205655526992,0.891358024691358,0.9093198992443325,0.9407601318596083,0.9407058490920759,"{'model__estimator__max_depth': 6, 'model__n_estimators': 60}"

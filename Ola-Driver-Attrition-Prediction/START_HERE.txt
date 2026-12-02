@@ -1,0 +1,49 @@
+OLA DRIVER ATTRITION PREDICTION — START HERE
+
+1) Extract the ZIP file to a normal folder (for example, Desktop\Ola-Driver-Attrition-Prediction).
+2) Open VS Code -> File -> Open Folder -> select the extracted Ola-Driver-Attrition-Prediction folder.
+3) Open Terminal -> New Terminal. Make sure the terminal is at the project root (the folder containing README.md).
+4) Create a Python environment and install packages:
+
+   python -m venv .venv
+   .\.venv\Scripts\activate
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+
+   If PowerShell blocks activation, use Command Prompt and run:
+   .venv\Scripts\activate.bat
+
+5) Run the unit tests:
+   pytest -q
+
+6) Run the full analysis:
+   python src/run_analysis.py
+
+7) Open the Jupyter notebook:
+   jupyter notebook notebooks/Ola_Driver_Attrition_Analysis.ipynb
+
+GITHUB PUSH (the GitHub repository has already been created):
+
+   git init
+   git branch -M main
+   git remote add origin https://github.com/PriyanshuShivhare7410/Ola-Driver-Attrition-Prediction.git
+   git add .
+   git status
+
+Before committing, confirm these local/private files are NOT listed as staged files:
+- data/raw/ola_driver_scaler.csv
+- reports/original_submission_reference.pdf
+- outputs/tables/driver_level_dataset.csv
+
+They are excluded by .gitignore. Then run:
+
+   git commit -m "Add complete Ola driver attrition analysis project"
+   git push -u origin main
+
+If Git says origin already exists, run:
+   git remote set-url origin https://github.com/PriyanshuShivhare7410/Ola-Driver-Attrition-Prediction.git
+
+IMPORTANT:
+- The CSV and the earlier PDF are included in this local ZIP for local execution/reference, but .gitignore prevents them from being uploaded to the public repository.
+- Do not remove .gitignore.
+- The model metrics are retrospective case-study metrics. The README explains why the model is not yet a validated live early-warning system.
